@@ -1,0 +1,46 @@
+body{
+    margin: 100px;
+    background-color: antiquewhite;
+}
+main{
+    width: 100%;
+    max-width: 1000px
+}
+img{
+    width: 100%;
+}
+
+
+header{
+    background-color:green;
+    border-radius: 10px;
+    text-align: center;
+    margin: auto;
+    color: white;
+}
+
+nav{
+    word-spacing: 25px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+
+article{
+    background-color: white;
+    border-radius: 10px;
+    margin: auto;
+}
+
+.vizek{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 5px; 
+}
+
+@media screen and (max width 600px){
+    .vizek{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
